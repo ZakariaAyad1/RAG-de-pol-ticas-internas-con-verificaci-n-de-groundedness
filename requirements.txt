@@ -1,0 +1,13 @@
+openai
+chromadb
+python-dotenv
+langchain
+langchain-openai
+langchain-chroma
+langchain-text-splitters
+truststore
+
+pydantic
+langchain
+langchain-huggingface
+sentence-transformers
