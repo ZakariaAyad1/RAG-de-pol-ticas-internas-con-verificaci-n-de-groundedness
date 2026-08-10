@@ -1,0 +1,26 @@
+[
+  {
+    "question": "How many vacation days do employees receive?",
+    "expected_source": "vacation_policy.md"
+  },
+  {
+    "question": "What's the yearly paid leave allowance?",
+    "expected_source": "vacation_policy.md"
+  },
+  {
+    "question": "How often can employees work from home?",
+    "expected_source": "remote_work_policy.md"
+  },
+  {
+    "question": "When can new employees start working remotely?",
+    "expected_source": "remote_work_policy.md"
+  },
+  {
+    "question": "What's the maximum hotel reimbursement?",
+    "expected_source": "expenses_policy.md"
+  },
+  {
+    "question": "What's the lodging spending limit during business travel?",
+    "expected_source": "expenses_policy.md"
+  }
+]
